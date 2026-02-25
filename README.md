@@ -1,4 +1,3 @@
----
 
 # NumPy Analyzer
 
@@ -48,37 +47,6 @@ NumPy Analyzer is a simple menu-driven data analytics tool built using Python an
 * Correlation
 
 ---
-
-# Requirements
-
-* Python 3.10 or higher (required for match-case)
-* NumPy library
-
-Install NumPy using:
-
-pip install numpy
-
----
-
-# Project Structure
-
-numpy_analyzer/
-│
-├── numpy_analyzer.py
-└── README.md
-
----
-
-# How to Run
-
-1. Open Terminal or Command Prompt
-2. Navigate to the project folder
-3. Run the file using:
-
-python numpy_analyzer.py
-
----
-
 # Example Usage
 
 ===== NumPy Analyzer =====
